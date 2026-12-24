@@ -1,0 +1,15 @@
+--enable-version3
+--enable-pthreads
+--enable-audiotoolbox
+--enable-videotoolbox
+--enable-neon
+--enable-libmp3lame
+--enable-libsoxr
+--enable-libopus
+--enable-libvorbis
+--enable-libgsm
+--disable-debug
+--disable-doc
+--disable-ffplay
+--disable-gpl
+--disable-nonfree

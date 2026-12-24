@@ -1,0 +1,5 @@
+module CTagLibPkg [system] {
+    header "taglib_shim.h"
+    link "tag"
+    export *
+}

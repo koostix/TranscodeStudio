@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+*.xcodeproj/
+DerivedData/
+.DS_Store
+Vendor/bin/*
+!Vendor/bin/.gitkeep
+Vendor/soundfonts/*.sf2
+Vendor/soundfonts/*.sf3
+!Vendor/soundfonts/.gitkeep
+dist/
+*.dmg

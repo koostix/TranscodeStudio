@@ -1,0 +1,13 @@
+GNU LESSER GENERAL PUBLIC LICENSE
+Version 2.1, February 1999
+
+Copyright (C) 1991, 1999 Free Software Foundation, Inc.
+51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
+This component (FFmpeg LGPL build, LAME, libsoxr, TagLib, Chromaprint, FluidSynth) is
+licensed under the terms of the GNU Lesser General Public License v2.1 (or later).
+Full text: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
+
+Per LGPL requirements, dynamically linked or isolated external binaries can be
+rebuilt and replaced by the user. See Vendor/scripts/build-ffmpeg-lgpl.sh and
+Vendor/LICENSES/ffmpeg-configure-flags.txt for exact build configuration.
